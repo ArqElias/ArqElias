@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hey there! Arquitetura, BIM e Automação](assets/header.svg)
+![Hey there! Arquitetura, BIM e Automação](profile/assets/header.svg)
 
 </div>
 
@@ -51,3 +51,16 @@ Hoje integro o **Núcleo BIM**, na área de Tecnologia e Inovação, onde:
 
 **Em desenvolvimento:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+## 🏙️ Minha cidade de contribuições
+
+Cada quadradinho do gráfico virou um lote: **terreno vazio → casinha → sobrado → prédio → torre**. Quanto mais contribuições no dia, maior a construção.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/city-light.svg">
+  <img alt="Cidade de contribuições" src="profile/assets/city-light.svg">
+</picture>
+</div>
+
+<sub>A cidade é regenerada todo dia por uma GitHub Action (`scripts/build_city.py`).</sub>
